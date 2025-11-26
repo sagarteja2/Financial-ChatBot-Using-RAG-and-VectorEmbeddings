@@ -1,0 +1,62 @@
+# -------------------------
+# Python Cache & Bytecode
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# -------------------------
+# Virtual Environment
+# -------------------------
+venv/
+.env/
+.env.*
+
+# -------------------------
+# IDE / Editor Files
+# -------------------------
+.vscode/
+*.code-workspace
+
+# -------------------------
+# OS Generated Files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Logs
+# -------------------------
+*.log
+
+# -------------------------
+# Database / Chroma DB
+# -------------------------
+my_chroma_db/
+*.sqlite3
+*.db
+
+# -------------------------
+# Project Generated Files
+# -------------------------
+chunked_texts/
+embeddings/
+extracted_texts/
+pdf_reports/
+
+# If pdf_reports contains manually added PDFs, remove the above line
+
+# -------------------------
+# Temporary Files
+# -------------------------
+tmp/
+temp/
+*.tmp
+
+# -------------------------
+# Python packaging
+# -------------------------
+build/
+dist/
+*.egg-info/
