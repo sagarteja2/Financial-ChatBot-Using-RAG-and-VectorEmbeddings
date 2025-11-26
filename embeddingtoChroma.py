@@ -7,7 +7,7 @@ import google.generativeai as genai
 # -----------------------------
 # Configuration
 # -----------------------------
-API_KEY = "AIzaSyCpFR1Uo2iM80JLDmb23BjQks93kg2XHLM"  
+API_KEY = 
 genai.configure(api_key=API_KEY)
 EMBED_MODEL = "models/embedding-001"
 
