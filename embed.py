@@ -3,8 +3,7 @@ import json
 import time
 import google.generativeai as genai
 
-API_KEY = "AIzaSyDIsQfd6OM-MHBhry-R_VFhzDsIpgeQ0Vc"
-# AIzaSyCpFR1Uo2iM80JLDmb23BjQks93kg2XHLM
+API_KEY = 
 
 genai.configure(api_key=API_KEY)
 EMBED_MODEL = "models/embedding-001"

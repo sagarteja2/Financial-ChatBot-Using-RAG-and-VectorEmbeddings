@@ -8,7 +8,7 @@ import google.generativeai as genai
 # -----------------------------
 # Configuration
 # -----------------------------
-API_KEY = "AIzaSyCpFR1Uo2iM80JLDmb23BjQks93kg2XHLM"  # ⚠️ Replace with your actual Gemini API key
+API_KEY =  # ⚠️ Replace with your actual Gemini API key
 genai.configure(api_key=API_KEY)
 EMBED_MODEL = "models/embedding-001"
 
